@@ -1,0 +1,1 @@
+The QMC2 wiki us [here](https://wiki.batcom-it.net/index.php/Main_Page)!
